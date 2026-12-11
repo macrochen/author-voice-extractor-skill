@@ -1,3 +1,8 @@
+---
+name: author-voice-extractor-skill
+description: Use when extracting an author's writing style and voice from books — catchphrases, sentence patterns, rhetorical preferences — or aggregating language habits across multiple books, or distinguishing original quotes from others' descriptions for a person-series. Takes book files (PDF/MD/TXT/EPUB/MOBI/AZW3) plus author name and outputs 02-author-voice.md.
+---
+
 # Author Voice Extractor Skill
 
 ## 触发条件
